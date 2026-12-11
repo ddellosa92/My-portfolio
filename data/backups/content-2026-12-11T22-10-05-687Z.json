@@ -1,0 +1,637 @@
+{
+  "site": {
+    "brand": "Eduardo Fortes",
+    "title": "Eduardo — Visual storyteller for narrative games",
+    "description": "Graphic design, video editing, motion and key art for narrative game studios. Trailers, cinematic promos, animated illustration and art-directed promotional graphics.",
+    "email": "ddellosa92@gmail.com",
+    "availability": "Open to long-term, part-time work · Remote",
+    "footer": "Designed, cut & coded by hand · 2026"
+  },
+  "theme": {
+    "bg": "#0c0d0d",
+    "panel": "#151c23",
+    "line": "#27333e",
+    "text": "#f0f9ff",
+    "muted": "#93a3b0",
+    "accent": "#4fd1c5",
+    "accent2": "#ff6b57"
+  },
+  "loader": {
+    "show": true,
+    "word": "Eduardo-Fortes.",
+    "sub": "Opening the dossier"
+  },
+  "nav": [
+    {
+      "label": "The brief",
+      "href": "#brief"
+    },
+    {
+      "label": "Case files",
+      "href": "#work"
+    },
+    {
+      "label": "Vessa",
+      "href": "#vessa"
+    },
+    {
+      "label": "Motion lab",
+      "href": "#lab"
+    },
+    {
+      "label": "Toolkit",
+      "href": "#toolkit"
+    }
+  ],
+  "navCta": {
+    "label": "Apply",
+    "href": "#apply"
+  },
+  "hero": {
+    "kicker": "File 001 · Graphic design · Video · Motion",
+    "line1": "I turn game art into",
+    "line2": "stories people stop for.",
+    "lede": "Trailers, cinematic promos, animated illustration and art-directed key art — built from your artwork, music and world, inside your visual direction.",
+    "primaryLabel": "Watch the showreel",
+    "duration": "0:31",
+    "secondaryLabel": "See the case files",
+    "secondaryHref": "#work",
+    "video": "assets/video/reel.mp4",
+    "poster": "assets/img/reel-poster.webp",
+    "caption": "Showreel — edited, graded & titled by me"
+  },
+  "marquee": {
+    "show": true,
+    "words": [
+      "Trailers",
+      "Key art",
+      "Motion graphics",
+      "Typography",
+      "Colour grading",
+      "Animated illustration",
+      "Game capture",
+      "UI design",
+      "Blender",
+      "Unreal Engine",
+      "Art direction",
+      "Sound design"
+    ]
+  },
+  "stats": {
+    "show": true,
+    "items": [
+      {
+        "value": 5,
+        "label": "Case files"
+      },
+      {
+        "value": 48,
+        "label": "Screens designed"
+      },
+      {
+        "value": 2,
+        "label": "Films cut"
+      },
+      {
+        "value": 5,
+        "label": "Original posters"
+      }
+    ]
+  },
+  "brief": {
+    "show": true,
+    "kicker": "02 · The brief, answered",
+    "title": "You asked for a creative who takes initiative.",
+    "titleAccent": "Here’s the evidence, line by line.",
+    "items": [
+      {
+        "ask": "“Editing game trailers, cinematic promotional videos”",
+        "title": "Two films, cut & graded",
+        "copy": "A showreel and an original game teaser — pacing, transitions, kinetic type, colour treatment and a synthesised sound bed.",
+        "href": "#vessa",
+        "cta": "Watch the Vessa teaser"
+      },
+      {
+        "ask": "“Animating character illustrations”",
+        "title": "Living illustration",
+        "copy": "Still key art brought to life with embers, haze and a parallax push-in — built in code, no video file.",
+        "href": "#lab",
+        "cta": "Try it"
+      },
+      {
+        "ask": "“Designing promotional graphics”",
+        "title": "Posters & key art",
+        "copy": "Five case-file boards plus an original poster system: five animated styles, one visual language.",
+        "href": "#work",
+        "cta": "Open case files"
+      },
+      {
+        "ask": "“Maintaining an established artistic direction”",
+        "title": "Colour-grade lab",
+        "copy": "Five grades on the same artwork — proof I test a look against the world before committing to it.",
+        "href": "#lab",
+        "cta": "Grade an image"
+      },
+      {
+        "ask": "“Creative ways to showcase our games”",
+        "title": "Interactive showcases",
+        "copy": "A playable parliament, a live poster generator and a 3D venue board: showcase pieces that invite a click.",
+        "href": "#vessa",
+        "cta": "Play with Vessa"
+      },
+      {
+        "ask": "“Website management… other technical responsibilities”",
+        "title": "I build the whole stack",
+        "copy": "This site runs on my own small Node server with an admin panel: every word, image and colour is editable without code.",
+        "href": "#toolkit",
+        "cta": "See the toolkit"
+      }
+    ]
+  },
+  "work": {
+    "show": true,
+    "kicker": "03 · Case files",
+    "title": "Five projects. Each one: what it needed,",
+    "titleAccent": "and what I personally made.",
+    "note": "Existing artwork, a fixed art direction, one polished result — the same discipline your team needs from a collaborator.",
+    "projects": [
+      {
+        "id": "ironfront",
+        "title": "IronFront",
+        "kind": "Tactical squad command",
+        "year": "2026",
+        "cover": "assets/img/ironfront-0.webp",
+        "gallery": [
+          "assets/img/ironfront-0.webp",
+          "assets/img/ironfront-1.webp",
+          "assets/img/ironfront-2.webp",
+          "assets/img/ironfront-3.webp",
+          "assets/img/ironfront-4.webp",
+          "assets/img/ironfront-5.webp",
+          "assets/img/ironfront-6.webp",
+          "assets/img/ironfront-7.webp",
+          "assets/img/ironfront-8.webp",
+          "assets/img/ironfront-9.webp",
+          "assets/img/ironfront-10.webp"
+        ],
+        "brief": "Sell a squad-command game in a single frame: a hero soldier, a living battlefield, and the tactical UI that makes it playable.",
+        "did": [
+          "Composed the key art — foreground hero, mid-ground armour push, deep skyline — so the eye lands on the character first and the map last.",
+          "Designed the HUD language: squad strip, mini-map, mission card, gold-on-charcoal palette.",
+          "Laid out the full flow from mode select to battle results as consistent screens."
+        ],
+        "tags": [
+          "Key art",
+          "HUD / UI",
+          "Colour direction",
+          "Screen flow"
+        ],
+        "palette": [
+          "#1c1a17",
+          "#c9a45c",
+          "#8a7a5e",
+          "#4aa3df"
+        ]
+      },
+      {
+        "id": "skystrike",
+        "title": "SkyStrike",
+        "kind": "Air combat simulator",
+        "year": "2026",
+        "cover": "assets/img/skystrike-0.webp",
+        "gallery": [
+          "assets/img/skystrike-0.webp",
+          "assets/img/skystrike-1.webp",
+          "assets/img/skystrike-2.webp",
+          "assets/img/skystrike-3.webp",
+          "assets/img/skystrike-4.webp",
+          "assets/img/skystrike-5.webp",
+          "assets/img/skystrike-6.webp",
+          "assets/img/skystrike-7.webp",
+          "assets/img/skystrike-8.webp",
+          "assets/img/skystrike-9.webp",
+          "assets/img/skystrike-10.webp"
+        ],
+        "brief": "Explain seven steps of a game — from mode select to the victory screen — on one board that still feels cinematic.",
+        "did": [
+          "Storyboarded the player journey as seven numbered panels around a central brand lock-up.",
+          "Matched cockpit HUD, typography and glow language across every panel for one coherent identity.",
+          "Treated light as the narrative: golden-hour sky against cold cyan interface."
+        ],
+        "tags": [
+          "Storyboarding",
+          "Brand lock-up",
+          "HUD / UI",
+          "Light & colour"
+        ],
+        "palette": [
+          "#0f2236",
+          "#2fd0ff",
+          "#f08a3c",
+          "#e9eef5"
+        ]
+      },
+      {
+        "id": "fleetstrike",
+        "title": "FleetStrike",
+        "kind": "Naval command",
+        "year": "2026",
+        "cover": "assets/img/fleetstrike-1.webp",
+        "gallery": [
+          "assets/img/fleetstrike-0.webp",
+          "assets/img/fleetstrike-1.webp",
+          "assets/img/fleetstrike-2.webp",
+          "assets/img/fleetstrike-3.webp",
+          "assets/img/fleetstrike-4.webp",
+          "assets/img/fleetstrike-5.webp",
+          "assets/img/fleetstrike-6.webp",
+          "assets/img/fleetstrike-7.webp",
+          "assets/img/fleetstrike-8.webp",
+          "assets/img/fleetstrike-9.webp",
+          "assets/img/fleetstrike-10.webp"
+        ],
+        "brief": "A naval sibling to the same product family — same system, new mood.",
+        "did": [
+          "Adapted a shared UI system to a new setting without losing family resemblance.",
+          "Designed scoreboard, mission-complete and results screens for fast reading under pressure.",
+          "Captured and framed gameplay moments for promotional use."
+        ],
+        "tags": [
+          "UI system",
+          "Gameplay capture",
+          "Results screens"
+        ],
+        "palette": [
+          "#0b1a2a",
+          "#32c5ff",
+          "#ff7a2a",
+          "#d9e4ee"
+        ]
+      },
+      {
+        "id": "cuemetric",
+        "title": "CueMetric",
+        "kind": "Snooker analytics",
+        "year": "2026",
+        "cover": "assets/img/cuemetric-0.webp",
+        "gallery": [
+          "assets/img/cuemetric-0.webp",
+          "assets/img/cuemetric-1.webp",
+          "assets/img/cuemetric-2.webp",
+          "assets/img/cuemetric-3.webp",
+          "assets/img/cuemetric-4.webp",
+          "assets/img/cuemetric-5.webp",
+          "assets/img/cuemetric-6.webp",
+          "assets/img/cuemetric-7.webp"
+        ],
+        "brief": "Make data feel human: a computer-vision tool presented through a player, a table and a clear pipeline.",
+        "did": [
+          "Built an information-dense board that still reads in three seconds — face first, numbers second.",
+          "Visualised the pipeline (video → detection → pose → trajectory → insight) as a left-to-right story.",
+          "Designed overlays for ball tracking, pose angles and shot trajectories."
+        ],
+        "tags": [
+          "Data storytelling",
+          "Overlay graphics",
+          "Information design"
+        ],
+        "palette": [
+          "#0b1220",
+          "#2d8cff",
+          "#1f7a3a",
+          "#f2f4f8"
+        ]
+      },
+      {
+        "id": "seatvista",
+        "title": "SeatVista",
+        "kind": "Real-time 3D ticketing",
+        "year": "2026",
+        "cover": "assets/img/seatvista-0.webp",
+        "gallery": [
+          "assets/img/seatvista-0.webp",
+          "assets/img/seatvista-1.webp",
+          "assets/img/seatvista-2.webp",
+          "assets/img/seatvista-3.webp",
+          "assets/img/seatvista-4.webp",
+          "assets/img/seatvista-5.webp",
+          "assets/img/seatvista-6.webp"
+        ],
+        "brief": "Show a six-step product journey as if it were a product film storyboard.",
+        "did": [
+          "Storyboarded discovery → 3D venue → seat preview → checkout → tickets with directional flow arrows.",
+          "Art-directed an electric violet / teal palette against live-crowd photography.",
+          "Showcased the real-time 3D venue and seat-preview idea as a clear, scannable flow."
+        ],
+        "tags": [
+          "Product storyboard",
+          "Art direction",
+          "WebGL"
+        ],
+        "palette": [
+          "#150a3a",
+          "#6a3cff",
+          "#18c7b3",
+          "#f5f3ff"
+        ]
+      }
+    ]
+  },
+  "vessa": {
+    "show": true,
+    "kicker": "04 · Original work",
+    "title": "VESSA",
+    "titleAccent": "a political RPG that doesn’t exist — yet.",
+    "intro": "To show what I’d bring to a narrative political RPG, I invented one. Vessa is a fictional republic after a disputed election; you are the new Secretary of the Interior with ninety days to hold it together. Everything below — the posters, the film, the sound, the parliament — I made from scratch.",
+    "disclaimer": "A self-initiated concept pitch made for this portfolio. Not a shipped game and not affiliated with any studio.",
+    "film": {
+      "title": "Teaser — “Ninety Days”",
+      "video": "assets/video/vessa-teaser.mp4",
+      "poster": "assets/img/vessa-poster.webp",
+      "note": "Edited, typeset and graded by me. The sound bed — drone, heartbeat, clock tick, title hit — is synthesised from scratch."
+    },
+    "postersTitle": "The state’s visual language",
+    "postersNote": "Five procedural poster styles share one rule-set: two inks, hard shapes, grain, a caption band. Each is drawn in code and animated live. Click one to open it.",
+    "posters": [
+      {
+        "style": "rays",
+        "lines": [
+          "ORDER",
+          "IS THE FIRST",
+          "FREEDOM"
+        ],
+        "accent": "#b9462e",
+        "seed": 7,
+        "serial": "No. 047",
+        "caption": "Ministry of Order"
+      },
+      {
+        "style": "skyline",
+        "lines": [
+          "BUILD",
+          "THE MORNING"
+        ],
+        "accent": "#d89a2b",
+        "seed": 11,
+        "serial": "No. 112",
+        "caption": "Ministry of Works"
+      },
+      {
+        "style": "crowd",
+        "lines": [
+          "ONE PEOPLE",
+          "ONE REPUBLIC"
+        ],
+        "accent": "#2f9aa8",
+        "seed": 5,
+        "serial": "No. 008",
+        "caption": "Concord of Labour"
+      },
+      {
+        "style": "eye",
+        "lines": [
+          "SOMEONE",
+          "IS ALWAYS",
+          "LISTENING"
+        ],
+        "accent": "#b9462e",
+        "seed": 3,
+        "serial": "No. 199",
+        "caption": "Ministry of Quiet"
+      },
+      {
+        "style": "wheat",
+        "lines": [
+          "THE LAND",
+          "FEEDS THE STATE"
+        ],
+        "accent": "#c9a45c",
+        "seed": 9,
+        "serial": "No. 061",
+        "caption": "Ministry of Harvest"
+      }
+    ],
+    "decree": {
+      "title": "Write a decree",
+      "note": "Type a slogan, pick a ministry, tint it. It’s drawn live — download the SVG for your own use.",
+      "defaultSlogan": "NO ONE WALKS ALONE",
+      "defaultAccent": "#b9462e"
+    },
+    "parliament": {
+      "title": "The Chamber",
+      "note": "Visual storytelling with data. 150 seats, 76 to govern. Tap parties to build a coalition — the hemicycle redraws itself.",
+      "total": 150,
+      "threshold": 76,
+      "parties": [
+        {
+          "name": "Concord of Labour",
+          "short": "CL",
+          "color": "#b9462e",
+          "seats": 48,
+          "blurb": "Unions, rail & the old capital."
+        },
+        {
+          "name": "Iron Pact",
+          "short": "IP",
+          "color": "#6f86a0",
+          "seats": 41,
+          "blurb": "Army, order & the northern provinces."
+        },
+        {
+          "name": "Meridian Union",
+          "short": "MU",
+          "color": "#d89a2b",
+          "seats": 33,
+          "blurb": "Ports, banks & reformers."
+        },
+        {
+          "name": "Free Harbour",
+          "short": "FH",
+          "color": "#2f9aa8",
+          "seats": 20,
+          "blurb": "Students, press & the coast."
+        },
+        {
+          "name": "Independents",
+          "short": "IN",
+          "color": "#8d8472",
+          "seats": 8,
+          "blurb": "Nobody’s vote is free."
+        }
+      ]
+    },
+    "rules": [
+      {
+        "h": "Two inks, no gradients",
+        "p": "The state prints cheaply. Flat shapes, one accent per poster, grain on top. Restraint makes it feel real."
+      },
+      {
+        "h": "Serif for power, mono for paperwork",
+        "p": "Fraunces carries the state’s voice. IBM Plex Mono is every form, serial number and stamp."
+      },
+      {
+        "h": "Every frame has a caption band",
+        "p": "A dark band with a single hard rule keeps text legible on any art — and reads as official."
+      },
+      {
+        "h": "Motion is slow and mechanical",
+        "p": "Rotation, pulses, a single blink. Nothing bounces: this is a state that never hurries."
+      }
+    ]
+  },
+  "lab": {
+    "show": true,
+    "kicker": "05 · Motion lab",
+    "title": "Two experiments you can touch.",
+    "note": "Taking initiative means trying things nobody assigned. These run live in your browser.",
+    "gradeTitle": "A · Colour-grade lab",
+    "gradeDesc": "One piece of artwork, five moods. Drag to compare — the way I test a look before committing a whole trailer to it.",
+    "liveTitle": "B · Living illustration",
+    "liveDesc": "A still key-art frame brought to life: drifting embers, haze and a slow push-in that follows your cursor. No video file — pure motion graphics.",
+    "liveImage": "assets/img/ironfront-0.webp",
+    "grades": [
+      {
+        "name": "Original",
+        "note": "As delivered.",
+        "filter": "none",
+        "tint": "",
+        "blend": "normal"
+      },
+      {
+        "name": "The Ledger",
+        "note": "Faded paper, bureaucratic ink. Quiet dread.",
+        "filter": "sepia(.45) saturate(.72) contrast(1.1) brightness(.92)",
+        "tint": "rgba(120,70,40,.28)",
+        "blend": "multiply"
+      },
+      {
+        "name": "Dusk Council",
+        "note": "Teal shadows, amber highlights.",
+        "filter": "saturate(.95) contrast(1.15) brightness(.95)",
+        "tint": "linear-gradient(160deg, rgba(30,90,110,.55), rgba(230,150,60,.35))",
+        "blend": "soft-light"
+      },
+      {
+        "name": "Noir Dossier",
+        "note": "Monochrome, hard contrast.",
+        "filter": "grayscale(1) contrast(1.3) brightness(.88)",
+        "tint": "",
+        "blend": "normal"
+      },
+      {
+        "name": "Campaign Poster",
+        "note": "Two-ink propaganda print.",
+        "filter": "grayscale(1) contrast(1.5) brightness(1.05)",
+        "tint": "#b9462e",
+        "blend": "multiply"
+      }
+    ],
+    "sources": [
+      {
+        "label": "IronFront",
+        "image": "assets/img/ironfront-0.webp"
+      },
+      {
+        "label": "SkyStrike",
+        "image": "assets/img/skystrike-5.webp"
+      },
+      {
+        "label": "CueMetric",
+        "image": "assets/img/cuemetric-0.webp"
+      },
+      {
+        "label": "FleetStrike",
+        "image": "assets/img/fleetstrike-1.webp"
+      }
+    ]
+  },
+  "process": {
+    "show": true,
+    "kicker": "06 · How I work",
+    "title": "From a loose idea to a delivered cut.",
+    "steps": [
+      {
+        "n": "01",
+        "h": "Read the world",
+        "p": "Absorb the art bible, the tone of the writing and the music before touching a timeline. Direction is set by your game, not my taste."
+      },
+      {
+        "n": "02",
+        "h": "Board it",
+        "p": "Thumbnail the beats, pick the typeface and palette, cut a rough animatic to test rhythm against the track."
+      },
+      {
+        "n": "03",
+        "h": "Cut, animate, grade",
+        "p": "Edit to the music, animate illustration and type, grade the whole piece into one consistent look."
+      },
+      {
+        "n": "04",
+        "h": "Deliver everywhere",
+        "p": "Master once; export every format — 16:9 trailer, 9:16 social cut, GIF loops, store capsule and key-art stills."
+      }
+    ]
+  },
+  "toolkit": {
+    "show": true,
+    "kicker": "07 · Toolkit",
+    "title": "Software I regularly use.",
+    "groups": [
+      {
+        "group": "Video & motion",
+        "items": [
+          "FFmpeg (editing, grading, encoding)",
+          "GSAP / CSS / Canvas motion",
+          "Colour grading & film-look pipelines",
+          "Sound design (synthesis)"
+        ]
+      },
+      {
+        "group": "3D & game engines",
+        "items": [
+          "Blender",
+          "Unreal Engine",
+          "Unity (C#)",
+          "Three.js / WebGL"
+        ]
+      },
+      {
+        "group": "Web & tools",
+        "items": [
+          "HTML / CSS / JavaScript",
+          "React + Vite",
+          "Node (custom CMS & admin)",
+          "Python, OpenCV"
+        ]
+      },
+      {
+        "group": "Design fundamentals",
+        "items": [
+          "Composition & hierarchy",
+          "Typography",
+          "Colour & mood",
+          "Visual storytelling"
+        ]
+      }
+    ],
+    "interestsTitle": "Creative interests & games I love",
+    "interestsText": "",
+    "games": []
+  },
+  "apply": {
+    "show": true,
+    "kicker": "08 · Apply",
+    "title": "Let’s make something your players",
+    "titleAccent": "will want to screenshot.",
+    "lede": "Everything the posting asks for, in one place:",
+    "checks": [
+      "Portfolio of design & video work — case files, showreel and the Vessa teaser",
+      "My personal contribution to each project — listed in every case file",
+      "Creative software I use — see the toolkit",
+      "Independent, curious, happy to learn WordPress, Discord community tooling and engine work as the studio grows"
+    ],
+    "primaryLabel": "Email me",
+    "mailSubject": "Application — visual & video role",
+    "secondaryLabel": "Back to top ↑"
+  }
+}

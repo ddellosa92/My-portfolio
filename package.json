@@ -1,0 +1,12 @@
+{
+  "name": "yankee-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio site with a zero-dependency Node backend and admin panel",
+  "scripts": {
+    "start": "node server/server.mjs",
+    "build:default": "node tools/build-default.mjs"
+  },
+  "engines": { "node": ">=18" }
+}

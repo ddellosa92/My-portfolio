@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,800&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<style>html,body{margin:0;background:#000;width:1920px;height:1080px;overflow:hidden}svg{display:block}</style>
+<body><script src="../js/posters.js"></script>
+<script>
+  const q = new URLSearchParams(location.search);
+  const w = +q.get('w') || 1920, h = +q.get('h') || 1080;
+  document.body.innerHTML = Vessa.poster({
+    style: q.get('style'), lines: (q.get('lines') || '').split('|'), accent: q.get('accent') || undefined,
+    seed: +q.get('seed') || 7, serial: q.get('serial') || undefined, w, h, animate: false,
+  });
+  document.querySelector('svg').setAttribute('width', w); document.querySelector('svg').setAttribute('height', h);
+</script></body>
