@@ -6,7 +6,10 @@
   "description": "Portfolio site with a zero-dependency Node backend and admin panel",
   "scripts": {
     "start": "node server/server.mjs",
-    "build:default": "node tools/build-default.mjs"
+    "build:default": "node tools/build-default.mjs",
+    "publish": "node tools/publish.mjs"
   },
-  "engines": { "node": ">=18" }
+  "engines": {
+    "node": ">=18"
+  }
 }
